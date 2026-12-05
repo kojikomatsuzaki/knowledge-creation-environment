@@ -10,6 +10,11 @@
 
 正式承認・ライセンス決定は未実施。
 
+## 2026-12-05 — 日英対訳の追加
+
+- 全5文書に英語対訳と言語区切りを追加。命名ポリシーの日本語本文・版・状態は変更しない。
+- Obsidian正本への対訳反映は未完了。
+
 <!-- language: en -->
 
 # Changelog
@@ -21,3 +26,8 @@
 - Recorded the policy of maintaining a shared copy of the naming policy.
 
 Formal approval and license selection have not been completed.
+
+## 2026-12-05 — English translations
+
+- Added English translations and language markers to all five documents. The Japanese naming policy, version, and status remain unchanged.
+- Incorporation of the translation into the authoritative Obsidian document remains pending.
