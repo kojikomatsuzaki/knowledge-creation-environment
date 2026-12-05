@@ -1,3 +1,5 @@
+<!-- language: ja -->
+
 # 変更履歴
 
 ## 2026-12-05 — 初期構築（Draft）
@@ -7,3 +9,15 @@
 - 命名ポリシーの共有用複製を配置する方針を記録。
 
 正式承認・ライセンス決定は未実施。
+
+<!-- language: en -->
+
+# Changelog
+
+## 2026-12-05 — Initial construction (Draft)
+
+- Recorded the pinned reference to shared development standards v1.0.0 and the basis for adoption.
+- Added the project overview and design decisions.
+- Recorded the policy of maintaining a shared copy of the naming policy.
+
+Formal approval and license selection have not been completed.
